@@ -12,4 +12,4 @@ And then store them over time in a database and allow queries
 * Now you can spin up the various crawlers by starting start scripts in main directory
 * You can stop the various crawler scripts using the drop scripts in the main directory
 
-[ Change Log ]
+
