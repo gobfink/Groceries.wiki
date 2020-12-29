@@ -11,3 +11,5 @@ And then store them over time in a database and allow queries
 * Run "scripts/init_db.sh" to run the flask commands to create the structure of the database
 * Now you can spin up the various crawlers by starting start scripts in main directory
 * You can stop the various crawler scripts using the drop scripts in the main directory
+
+[Change Log]
